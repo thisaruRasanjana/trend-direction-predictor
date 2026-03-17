@@ -89,6 +89,7 @@ Run notebooks in order:
 
 ## Project Structure
 
+```
 data/
   raw/
   processed/
@@ -100,6 +101,7 @@ src/
   collect_trends.py
 README.md
 requirements.txt
+```
 
 ---
 
