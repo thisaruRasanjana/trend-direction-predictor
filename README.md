@@ -62,6 +62,8 @@ XGBoost | ~58.4%
 - Tree-based models perform better than linear models
 - Model is biased toward predicting upward trends
 - Volatility is not the main error factor
+- The naive momentum-based baseline achieved ~49.5% accuracy, indicating that trends do not strongly follow momentum and behave in a noisy manner.
+- The dataset is imbalanced with ~60% downward trends and ~40% upward trends, which may influence model predictions and contribute to observed biases.
 
 ---
 
